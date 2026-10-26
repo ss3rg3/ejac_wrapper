@@ -174,7 +174,7 @@ public class EjacScroller {
          * <pre>
          * SourceConfig sourceConfig = SourceConfig.of(s -> s
          *     .filter(f -> f
-         *         .includes("nodeBrowser.classification")
+         *         .includes("classifier.original")
          *     )
          * );</pre>
          */
